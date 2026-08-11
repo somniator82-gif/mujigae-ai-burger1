@@ -1,0 +1,6 @@
+{
+  "name": "무지개 AI 버거 (MUJIGAE AI BURGER)",
+  "description": "부산 온천천카페거리 수제버거 매장 무지개의 AI 맞춤 추천, 커스터마이징, 방문·포장·배달 및 특별 버거 사전 예약 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
